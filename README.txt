@@ -33,5 +33,3 @@ Como gerar os gráficos:
 
 python codigos/gera_graficos.py
 
-Observação:
-O código foi deixado simples e direto para facilitar a leitura e a defesa do trabalho.
